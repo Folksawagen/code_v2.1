@@ -1,0 +1,17 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/Desktop/project/code_v2/app/checkout/page": [
+      "static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "static/media/577b8067601e9847-s.p.e644b68f.woff2",
+      "static/media/1e23e5114abf0db3-s.p.b3163490.woff2",
+      "static/media/34da6f6f5d0d57a5-s.p.96754dc3.woff2",
+      "static/media/89d4f80f11029d6d-s.p.eabc3dff.woff2",
+      "static/media/876b05e81fb36bf6-s.p.5eeb9c45.woff2",
+      "static/media/118b6ed7ac256a99-s.p.772b3575.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}
